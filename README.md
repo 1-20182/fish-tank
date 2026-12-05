@@ -3,7 +3,7 @@
 一个可以自己养的 AI 伴侣。本地优先、离线可用、插件可扩展。
 手机和电脑用六位数字配对，**消息由电脑上的模型统一接话**。
 
-> 当前版本：**0.1.0**（2026-12-04）· 首个公开构建
+> 当前版本：**0.2.0**（2026-12-06）· 消息真相搬到服务器，跨端同步重建
 
 ## 下载
 
@@ -11,8 +11,8 @@
 
 | 平台 | 文件 | 说明 |
 |---|---|---|
-| Windows | `perch-desktop-0.1.0-win-x64.exe` | 免安装，双击即用（需要 WebView2，Win10/11 自带） |
-| Android | `perch-android-0.1.0-arm64.apk` | Android 7.0+，仅 arm64，直接安装 |
+| Windows | `perch-desktop-0.2.0-win-x64.exe` + `perch-desktop-0.2.0-resources.zip` | 免安装，双击即用（需要 WebView2，Win10/11 自带） |
+| Android | `perch-android-0.2.0-arm64.apk` | Android 7.0+，仅 arm64，直接安装 |
 
 ## 这个版本能做什么
 
